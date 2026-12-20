@@ -30,7 +30,7 @@ symbol decides it, so "❌ GUI · ✅ CLI" counts as ❌).
 |---|---|---|---|---|
 | macOS | 99 | 11 | 13 | 123 |
 | Windows | 79 | 25 | 19 | 123 |
-| Linux | 34 | 53 | 36 | 123 |
+| Linux | 35 | 52 | 36 | 123 |
 
 Headline gaps:
 
@@ -180,7 +180,7 @@ Headline gaps:
 | Outside links create/disconnect in GUI | ❌ CLI/connector only | ❌ CLI only | ❌ CLI only |
 | Commit ID set/view/unlink in GUI | ✅ field with resolve, unlink, copy full hash; Show/Hide Commit Date ⌥⌘D | ❌ C# model drops the fields; stored commits silently preserved | ❌ GUI; values preserved untouched through edits / CLI |
 | Commit details (full `git show`, open on GitHub/GitNav) | ✅ local sheet + external destinations (setting), Open Commit ⌥⌘O | ❌ | ❌ |
-| History tab per task | ✅ actor + sync outcome (applied/older/refused) | ✅ actor + relative time | ◐ field, values, timestamp; no actor, no outcome |
+| History tab per task | ✅ actor + sync outcome (applied/older/refused) | ✅ actor + relative time | ✅ actor and sync outcome when recorded |
 | Restore a single history change in GUI | ◐ task changes (`t<seq>`) only; no project-level (`e<seq>`) | ❌ no `Seq` in C# model, no wrapper, no button | ❌ CLI (`restore-change`) |
 | Archive/restore task + archived-items view | ✅ sheet per project | ✅ dialog per project | ✅ page per project (rows cannot be opened) |
 | Delete archived task for good | ✅ always confirms (ignores the delete setting) | ✅ inline confirm | ✅ confirms |
