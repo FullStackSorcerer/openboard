@@ -34,7 +34,7 @@ symbol decides it, so "❌ GUI · ✅ CLI" counts as ❌).
 
 Headline gaps:
 
-- **macOS** is the most complete GUI (only one with connector management, commit details,
+- **macOS** is the most complete GUI (only one with full connector management, commit details,
   read-only outside-link chips), but like Linux it has **no internal task links in the
   GUI** — Windows has them fully, and the core/UniFFI bridge exposes them unused. Board
   display options (layout, backlog, density, swimlanes, done window, card fields/style)
@@ -166,9 +166,9 @@ Headline gaps:
 |---|---|---|---|
 | Cross-project search: projects, tasks, modules | ✅ core-ranked; 40 tasks, ≤8 projects, ≤8 modules | ✅ core-ranked; 40 tasks, ≤8 projects, ≤8 modules | ◐ core `search`; 12 tasks, ≤8 projects, ≤8 modules; list doesn't scroll |
 | Settings reachable from palette | ✅ opens pane, scrolls, highlights row | ✅ opens pane and highlights the card | ❌ settings are not searchable |
-| Palette command breadth | ✅ ~28 command builders (navigation, project, tab, layout, swimlanes, task actions, connectors), expanded per project/lane; no import/export | ✅ same set minus connector and Swimlanes commands (25 builders); no import/export | ◐ 9 hardcoded commands (new item/project, home, Kanban, List, sidebar, settings, export, import), matched by title substring, no keywords |
+| Palette command breadth | ✅ ~28 command builders (navigation, project, tab, layout, swimlanes, task actions, connectors), expanded per project/lane; no import/export | ✅ same set minus connector and Swimlanes commands (25 builders); no import/export | ◐ 10 hardcoded commands (new item/project, home, Kanban, List, sidebar, settings, configure connectors, export, import), matched by title substring, no keywords |
 | Labels as search results | ❌ (label names are match fields, not results) | ❌ | ❌ |
-| Empty-query project switcher | ✅ all projects + 2 new commands | ✅ all projects + 2 new commands | ❌ only the 9 commands; results appear on typing, above the commands |
+| Empty-query project switcher | ✅ all projects + 2 new commands | ✅ all projects + 2 new commands | ❌ only the 10 commands; results appear on typing, above the commands |
 
 ## 8. Links, commits, history & agent claims
 
