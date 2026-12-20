@@ -655,7 +655,7 @@ pub fn svg_path(cr: &cairo::Context, data: &str) {
         loop {
             skip(&mut at);
             let more = bytes.get(at).is_some_and(|b| b.is_ascii_digit() || matches!(b, b'-' | b'.' | b'+'));
-            if !more && !(first && command.eq_ignore_ascii_case(&b'z')) {
+            if !(more || (first && command.eq_ignore_ascii_case(&b'z'))) {
                 break;
             }
             let origin = if relative { cur } else { (0.0, 0.0) };
