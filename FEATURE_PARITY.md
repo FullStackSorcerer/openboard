@@ -30,7 +30,7 @@ symbol decides it, so "❌ GUI · ✅ CLI" counts as ❌).
 |---|---|---|---|---|
 | macOS | 99 | 11 | 13 | 123 |
 | Windows | 79 | 25 | 19 | 123 |
-| Linux | 33 | 52 | 38 | 123 |
+| Linux | 33 | 53 | 37 | 123 |
 
 Headline gaps:
 
@@ -174,7 +174,7 @@ Headline gaps:
 
 | Feature | macOS | Windows | Linux |
 |---|---|---|---|
-| Internal links blocks/relates/evidence in GUI | ✅ Add Link sheet (⌘L), Links section, badges, open target, http evidence, remove | ✅ Add Link dialog (Ctrl+L), badges, open target, launch http evidence, remove | ❌ CLI (`link`/`unlink`) |
+| Internal links blocks/relates/evidence in GUI | ✅ Add Link sheet (⌘L), Links section, badges, open target, http evidence, remove | ✅ Add Link dialog (Ctrl+L), badges, open target, launch http evidence, remove | ◐ Links dialog (Ctrl+L), add, navigate and remove, evidence copy only |
 | Blocked chip on board (unfinished blocker) | ✅ board cards only | ✅ board cards only | ❌ |
 | Outside (connector) links shown on a task | ✅ read-only chips; click opens URL (disabled without one), copy ID/URL | ❌ | ✅ read-only references, copy ID and open or copy HTTP(S) URLs |
 | Outside links create/disconnect in GUI | ❌ CLI/connector only | ❌ CLI only | ❌ CLI only |
