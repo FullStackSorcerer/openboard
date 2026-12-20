@@ -180,6 +180,40 @@ cd openboard
 linux/install.sh
 ```
 
+### Local fork build (FullStackSorcerer)
+
+This local build is from the personal fork
+[FullStackSorcerer/openboard](https://github.com/FullStackSorcerer/openboard), branch
+`linux-merge`, which merges the open Linux pull requests onto upstream `main`:
+
+| PRs merged |
+| --- |
+| Linux: #148, #154, #155, #156, #157, #158, #160, #161, #163, #165, #169, #171, #172, #174, #175, #176 |
+| GTK: #35 standard GTK window buttons |
+| Fix: `linux/src/ui.rs` clippy `nonminimal_bool` cleanup |
+
+Conflicts resolved while merging: `FEATURE_PARITY.md` totals were recounted mechanically after each
+merge; `linux/src/panel.rs` keeps both attachments (#148) and outside links (#158); settings and
+exports keep both window size/maximized and swimlanes (#161); Markdown notes keep Ctrl+click links
+(#154) alongside code highlighting/copy (#169); Settings keeps connector management and the
+Data/Backups folder buttons (#175); command palette, links and history all stay in place.
+
+To build and install on Ubuntu without root, GTK 4 development files can live in a user-space
+sysroot (`~/personal/.gtk4-sysroot`, downloaded with `apt-get download` and unpacked with
+`dpkg-deb -x`):
+
+```bash
+S=~/personal/.gtk4-sysroot
+export PKG_CONFIG_PATH="$S/usr/lib/x86_64-linux-gnu/pkgconfig:$S/usr/share/pkgconfig:$S/usr/lib/pkgconfig"
+export LIBRARY_PATH="$S/usr/lib/x86_64-linux-gnu:$S/usr/lib"
+export C_INCLUDE_PATH="$S/usr/include:$S/usr/include/x86_64-linux-gnu"
+cd linux && cargo fmt --check && cargo clippy --locked --all-targets -- -D warnings && cargo test --locked
+cargo build --release --locked && ./install.sh
+```
+
+Built and installed for the current user at `~/.local/bin/openboard` (desktop entry and icon
+included); data stays in `~/.local/share/OpenBoard/OpenBoard.sqlite`.
+
 ## Agents
 
 ```bash
